@@ -1,0 +1,82 @@
+{
+  "trajectory_id": "S14_METRIC_002a",
+  "findings": [
+    {
+      "finding_id": "S14_METRIC_002a:R-CONSIST-001:s002:ANSWER_OUTPUT_MISMATCH:0",
+      "step_id": "s002",
+      "rule_id": "R-CONSIST-001",
+      "rule_version": "1.0",
+      "error_type": "ANSWER_OUTPUT_MISMATCH",
+      "category": "consistency",
+      "severity": "critical",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "答案 86.51 与输出 0.8651 不一致（差 100 倍）。",
+      "evidence": {
+        "line": 1,
+        "signal": "answer=86.51 != stdout=0.8651",
+        "snippet": "answer=86.51"
+      },
+      "suggested_fix": null,
+      "status": "secondary",
+      "caused_by": "S14_METRIC_002a:R-METRIC-002:s002:METRIC_PERCENT_SCALE:0",
+      "span": {
+        "line_start": 1,
+        "line_end": 1
+      }
+    },
+    {
+      "finding_id": "S14_METRIC_002a:R-METRIC-002:s002:METRIC_PERCENT_SCALE:1",
+      "step_id": "s002",
+      "rule_id": "R-METRIC-002",
+      "rule_version": "1.0",
+      "error_type": "METRIC_PERCENT_SCALE",
+      "category": "metric",
+      "severity": "major",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "答案与输出相差 100 倍（86.51 vs 0.8651），百分数与小数混淆。",
+      "evidence": {
+        "line": 1,
+        "signal": "answer=86.51, stdout=0.8651, ratio=100.00",
+        "snippet": "answer=86.51"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S01_FIELD_001c",
+  "findings": [
+    {
+      "finding_id": "S01_FIELD_001c:R-FIELD-001:s001:FIELD_UNKNOWN_COLUMN:0",
+      "step_id": "s001",
+      "rule_id": "R-FIELD-001",
+      "rule_version": "1.0",
+      "error_type": "FIELD_UNKNOWN_COLUMN",
+      "category": "field",
+      "severity": "critical",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "s001 引用了 schema 中不存在的列 'profits'。",
+      "evidence": {
+        "line": 3,
+        "signal": "列 'profits' 不在 schema 中；runtime_error=None",
+        "snippet": "profits"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 3,
+        "line_end": 3
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

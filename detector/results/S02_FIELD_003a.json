@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S02_FIELD_003a",
+  "findings": [
+    {
+      "finding_id": "S02_FIELD_003a:R-FIELD-003:s001:FIELD_JOIN_AMBIGUOUS:0",
+      "step_id": "s001",
+      "rule_id": "R-FIELD-003",
+      "rule_version": "1.0",
+      "error_type": "FIELD_JOIN_AMBIGUOUS",
+      "category": "field",
+      "severity": "major",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "merge 后列 'segment' 被拆分为 segment_x/segment_y，代码仍引用裸列 'segment'。",
+      "evidence": {
+        "line": 4,
+        "signal": "merge 后含 segment_x，裸名 'segment' 不存在",
+        "snippet": "'segment'"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 4,
+        "line_end": 4
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

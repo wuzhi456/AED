@@ -1,0 +1,82 @@
+{
+  "hv_FIELD_001": [
+    {
+      "error_type": "FIELD_UNKNOWN_COLUMN",
+      "rule_id": "R-FIELD-001",
+      "mutation_id": "FIELD_001",
+      "step_id": "s001"
+    }
+  ],
+  "hv_FIELD_004": [
+    {
+      "error_type": "FIELD_ID_AS_MEASURE",
+      "rule_id": "R-FIELD-004",
+      "mutation_id": "FIELD_004",
+      "step_id": "s001"
+    }
+  ],
+  "hv_FILTER_003": [
+    {
+      "error_type": "FILTER_CASE_SPACE_MISMATCH",
+      "rule_id": "R-FILTER-003",
+      "mutation_id": "FILTER_003",
+      "step_id": "s001"
+    }
+  ],
+  "hv_AGG_001": [
+    {
+      "error_type": "AGG_COUNT_NOT_DISTINCT",
+      "rule_id": "R-AGG-001",
+      "mutation_id": "AGG_001",
+      "step_id": "s001"
+    }
+  ],
+  "hv_AGG_003": [
+    {
+      "error_type": "AGG_MEAN_OF_MEANS",
+      "rule_id": "R-AGG-003",
+      "mutation_id": "AGG_003",
+      "step_id": "s001"
+    }
+  ],
+  "hv_AGG_004": [
+    {
+      "error_type": "AGG_NON_ADDITIVE_SUM",
+      "rule_id": "R-AGG-004",
+      "mutation_id": "AGG_004",
+      "step_id": "s001"
+    }
+  ],
+  "hv_AGG_006": [
+    {
+      "error_type": "AGG_WRONG_FUNCTION",
+      "rule_id": "R-AGG-006",
+      "mutation_id": "AGG_006",
+      "step_id": "s001"
+    }
+  ],
+  "hv_METRIC_001": [
+    {
+      "error_type": "METRIC_DENOMINATOR",
+      "rule_id": "R-METRIC-001",
+      "mutation_id": "METRIC_001",
+      "step_id": "s001"
+    }
+  ],
+  "hv_METRIC_003": [
+    {
+      "error_type": "METRIC_GROWTH_DENOMINATOR",
+      "rule_id": "R-METRIC-003",
+      "mutation_id": "METRIC_003",
+      "step_id": "s001"
+    }
+  ],
+  "hv_TYPE_001": [
+    {
+      "error_type": "TYPE_NUMERIC_AS_STRING",
+      "rule_id": "R-TYPE-001",
+      "mutation_id": "TYPE_001",
+      "step_id": "s001"
+    }
+  ]
+}

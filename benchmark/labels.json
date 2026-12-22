@@ -1,0 +1,554 @@
+{
+  "S01_FIELD_001a": [
+    {
+      "error_type": "FIELD_UNKNOWN_COLUMN",
+      "rule_id": "R-FIELD-001",
+      "mutation_id": "FIELD_001",
+      "step_id": "s001"
+    }
+  ],
+  "S01_FIELD_001b": [
+    {
+      "error_type": "FIELD_UNKNOWN_COLUMN",
+      "rule_id": "R-FIELD-001",
+      "mutation_id": "FIELD_001",
+      "step_id": "s001"
+    }
+  ],
+  "S01_FIELD_001c": [
+    {
+      "error_type": "FIELD_UNKNOWN_COLUMN",
+      "rule_id": "R-FIELD-001",
+      "mutation_id": "FIELD_001",
+      "step_id": "s001"
+    }
+  ],
+  "S02_FIELD_003a": [
+    {
+      "error_type": "FIELD_JOIN_AMBIGUOUS",
+      "rule_id": "R-FIELD-003",
+      "mutation_id": "FIELD_003",
+      "step_id": "s001"
+    }
+  ],
+  "S02_FIELD_003b": [
+    {
+      "error_type": "FIELD_JOIN_AMBIGUOUS",
+      "rule_id": "R-FIELD-003",
+      "mutation_id": "FIELD_003",
+      "step_id": "s001"
+    }
+  ],
+  "S02_FIELD_003c": [
+    {
+      "error_type": "FIELD_JOIN_AMBIGUOUS",
+      "rule_id": "R-FIELD-003",
+      "mutation_id": "FIELD_003",
+      "step_id": "s001"
+    }
+  ],
+  "S03_FIELD_004a": [
+    {
+      "error_type": "FIELD_ID_AS_MEASURE",
+      "rule_id": "R-FIELD-004",
+      "mutation_id": "FIELD_004",
+      "step_id": "s001"
+    }
+  ],
+  "S03_FIELD_004b": [
+    {
+      "error_type": "FIELD_ID_AS_MEASURE",
+      "rule_id": "R-FIELD-004",
+      "mutation_id": "FIELD_004",
+      "step_id": "s001"
+    }
+  ],
+  "S03_FIELD_004c": [
+    {
+      "error_type": "FIELD_ID_AS_MEASURE",
+      "rule_id": "R-FIELD-004",
+      "mutation_id": "FIELD_004",
+      "step_id": "s001"
+    }
+  ],
+  "S04_FILTER_001a": [
+    {
+      "error_type": "FILTER_EMPTY_RESULT",
+      "rule_id": "R-FILTER-001",
+      "mutation_id": "FILTER_001",
+      "step_id": "s001"
+    }
+  ],
+  "S04_FILTER_001b": [
+    {
+      "error_type": "FILTER_EMPTY_RESULT",
+      "rule_id": "R-FILTER-001",
+      "mutation_id": "FILTER_001",
+      "step_id": "s001"
+    }
+  ],
+  "S04_FILTER_001c": [
+    {
+      "error_type": "FILTER_EMPTY_RESULT",
+      "rule_id": "R-FILTER-001",
+      "mutation_id": "FILTER_001",
+      "step_id": "s001"
+    }
+  ],
+  "S05_FILTER_002a": [
+    {
+      "error_type": "FILTER_EXTREME_RETENTION",
+      "rule_id": "R-FILTER-002",
+      "mutation_id": "FILTER_002",
+      "step_id": "s001"
+    }
+  ],
+  "S05_FILTER_002b": [
+    {
+      "error_type": "FILTER_EXTREME_RETENTION",
+      "rule_id": "R-FILTER-002",
+      "mutation_id": "FILTER_002",
+      "step_id": "s001"
+    }
+  ],
+  "S05_FILTER_002c": [
+    {
+      "error_type": "FILTER_EXTREME_RETENTION",
+      "rule_id": "R-FILTER-002",
+      "mutation_id": "FILTER_002",
+      "step_id": "s001"
+    }
+  ],
+  "S06_FILTER_003a": [
+    {
+      "error_type": "FILTER_CASE_SPACE_MISMATCH",
+      "rule_id": "R-FILTER-003",
+      "mutation_id": "FILTER_003",
+      "step_id": "s001"
+    }
+  ],
+  "S06_FILTER_003b": [
+    {
+      "error_type": "FILTER_CASE_SPACE_MISMATCH",
+      "rule_id": "R-FILTER-003",
+      "mutation_id": "FILTER_003",
+      "step_id": "s001"
+    }
+  ],
+  "S06_FILTER_003c": [
+    {
+      "error_type": "FILTER_CASE_SPACE_MISMATCH",
+      "rule_id": "R-FILTER-003",
+      "mutation_id": "FILTER_003",
+      "step_id": "s001"
+    }
+  ],
+  "S07_FILTER_006a": [
+    {
+      "error_type": "FILTER_NULL_EXCLUDED",
+      "rule_id": "R-FILTER-006",
+      "mutation_id": "FILTER_006",
+      "step_id": "s001"
+    }
+  ],
+  "S07_FILTER_006b": [
+    {
+      "error_type": "FILTER_NULL_EXCLUDED",
+      "rule_id": "R-FILTER-006",
+      "mutation_id": "FILTER_006",
+      "step_id": "s001"
+    }
+  ],
+  "S07_FILTER_006c": [
+    {
+      "error_type": "FILTER_NULL_EXCLUDED",
+      "rule_id": "R-FILTER-006",
+      "mutation_id": "FILTER_006",
+      "step_id": "s001"
+    }
+  ],
+  "S08_AGG_001a": [
+    {
+      "error_type": "AGG_COUNT_NOT_DISTINCT",
+      "rule_id": "R-AGG-001",
+      "mutation_id": "AGG_001",
+      "step_id": "s001"
+    }
+  ],
+  "S08_AGG_001b": [
+    {
+      "error_type": "AGG_COUNT_NOT_DISTINCT",
+      "rule_id": "R-AGG-001",
+      "mutation_id": "AGG_001",
+      "step_id": "s001"
+    }
+  ],
+  "S08_AGG_001c": [
+    {
+      "error_type": "AGG_COUNT_NOT_DISTINCT",
+      "rule_id": "R-AGG-001",
+      "mutation_id": "AGG_001",
+      "step_id": "s001"
+    }
+  ],
+  "S09_AGG_002a": [
+    {
+      "error_type": "AGG_JOIN_FANOUT",
+      "rule_id": "R-AGG-002",
+      "mutation_id": "AGG_002",
+      "step_id": "s001"
+    }
+  ],
+  "S09_AGG_002b": [
+    {
+      "error_type": "AGG_JOIN_FANOUT",
+      "rule_id": "R-AGG-002",
+      "mutation_id": "AGG_002",
+      "step_id": "s001"
+    }
+  ],
+  "S09_AGG_002c": [
+    {
+      "error_type": "AGG_JOIN_FANOUT",
+      "rule_id": "R-AGG-002",
+      "mutation_id": "AGG_002",
+      "step_id": "s001"
+    }
+  ],
+  "S10_AGG_003a": [
+    {
+      "error_type": "AGG_MEAN_OF_MEANS",
+      "rule_id": "R-AGG-003",
+      "mutation_id": "AGG_003",
+      "step_id": "s001"
+    }
+  ],
+  "S10_AGG_003b": [
+    {
+      "error_type": "AGG_MEAN_OF_MEANS",
+      "rule_id": "R-AGG-003",
+      "mutation_id": "AGG_003",
+      "step_id": "s001"
+    }
+  ],
+  "S10_AGG_003c": [
+    {
+      "error_type": "AGG_MEAN_OF_MEANS",
+      "rule_id": "R-AGG-003",
+      "mutation_id": "AGG_003",
+      "step_id": "s001"
+    }
+  ],
+  "S11_AGG_004a": [
+    {
+      "error_type": "AGG_NON_ADDITIVE_SUM",
+      "rule_id": "R-AGG-004",
+      "mutation_id": "AGG_004",
+      "step_id": "s001"
+    }
+  ],
+  "S11_AGG_004b": [
+    {
+      "error_type": "AGG_NON_ADDITIVE_SUM",
+      "rule_id": "R-AGG-004",
+      "mutation_id": "AGG_004",
+      "step_id": "s001"
+    }
+  ],
+  "S11_AGG_004c": [
+    {
+      "error_type": "AGG_NON_ADDITIVE_SUM",
+      "rule_id": "R-AGG-004",
+      "mutation_id": "AGG_004",
+      "step_id": "s001"
+    }
+  ],
+  "S12_AGG_006a": [
+    {
+      "error_type": "AGG_WRONG_FUNCTION",
+      "rule_id": "R-AGG-006",
+      "mutation_id": "AGG_006",
+      "step_id": "s001"
+    }
+  ],
+  "S12_AGG_006b": [
+    {
+      "error_type": "AGG_WRONG_FUNCTION",
+      "rule_id": "R-AGG-006",
+      "mutation_id": "AGG_006",
+      "step_id": "s001"
+    }
+  ],
+  "S12_AGG_006c": [
+    {
+      "error_type": "AGG_WRONG_FUNCTION",
+      "rule_id": "R-AGG-006",
+      "mutation_id": "AGG_006",
+      "step_id": "s001"
+    }
+  ],
+  "S13_METRIC_001a": [
+    {
+      "error_type": "METRIC_DENOMINATOR",
+      "rule_id": "R-METRIC-001",
+      "mutation_id": "METRIC_001",
+      "step_id": "s001"
+    }
+  ],
+  "S13_METRIC_001b": [
+    {
+      "error_type": "METRIC_DENOMINATOR",
+      "rule_id": "R-METRIC-001",
+      "mutation_id": "METRIC_001",
+      "step_id": "s001"
+    }
+  ],
+  "S13_METRIC_001c": [
+    {
+      "error_type": "METRIC_DENOMINATOR",
+      "rule_id": "R-METRIC-001",
+      "mutation_id": "METRIC_001",
+      "step_id": "s001"
+    }
+  ],
+  "S14_METRIC_002a": [
+    {
+      "error_type": "METRIC_PERCENT_SCALE",
+      "rule_id": "R-METRIC-002",
+      "mutation_id": "METRIC_002",
+      "step_id": "s002"
+    }
+  ],
+  "S14_METRIC_002b": [
+    {
+      "error_type": "METRIC_PERCENT_SCALE",
+      "rule_id": "R-METRIC-002",
+      "mutation_id": "METRIC_002",
+      "step_id": "s002"
+    }
+  ],
+  "S14_METRIC_002c": [
+    {
+      "error_type": "METRIC_PERCENT_SCALE",
+      "rule_id": "R-METRIC-002",
+      "mutation_id": "METRIC_002",
+      "step_id": "s002"
+    }
+  ],
+  "S15_METRIC_003a": [
+    {
+      "error_type": "METRIC_GROWTH_DENOMINATOR",
+      "rule_id": "R-METRIC-003",
+      "mutation_id": "METRIC_003",
+      "step_id": "s001"
+    }
+  ],
+  "S15_METRIC_003b": [
+    {
+      "error_type": "METRIC_GROWTH_DENOMINATOR",
+      "rule_id": "R-METRIC-003",
+      "mutation_id": "METRIC_003",
+      "step_id": "s001"
+    }
+  ],
+  "S15_METRIC_003c": [
+    {
+      "error_type": "METRIC_GROWTH_DENOMINATOR",
+      "rule_id": "R-METRIC-003",
+      "mutation_id": "METRIC_003",
+      "step_id": "s001"
+    }
+  ],
+  "S16_TYPE_001a": [
+    {
+      "error_type": "TYPE_NUMERIC_AS_STRING",
+      "rule_id": "R-TYPE-001",
+      "mutation_id": "TYPE_001",
+      "step_id": "s001"
+    }
+  ],
+  "S16_TYPE_001b": [
+    {
+      "error_type": "TYPE_NUMERIC_AS_STRING",
+      "rule_id": "R-TYPE-001",
+      "mutation_id": "TYPE_001",
+      "step_id": "s001"
+    }
+  ],
+  "S16_TYPE_001c": [
+    {
+      "error_type": "TYPE_NUMERIC_AS_STRING",
+      "rule_id": "R-TYPE-001",
+      "mutation_id": "TYPE_001",
+      "step_id": "s001"
+    }
+  ],
+  "S17_TYPE_002a": [
+    {
+      "error_type": "TYPE_DATE_AS_STRING",
+      "rule_id": "R-TYPE-002",
+      "mutation_id": "TYPE_002",
+      "step_id": "s001"
+    }
+  ],
+  "S17_TYPE_002b": [
+    {
+      "error_type": "TYPE_DATE_AS_STRING",
+      "rule_id": "R-TYPE-002",
+      "mutation_id": "TYPE_002",
+      "step_id": "s001"
+    }
+  ],
+  "S17_TYPE_002c": [
+    {
+      "error_type": "TYPE_DATE_AS_STRING",
+      "rule_id": "R-TYPE-002",
+      "mutation_id": "TYPE_002",
+      "step_id": "s001"
+    }
+  ],
+  "S18_CONSIST_001a": [
+    {
+      "error_type": "ANSWER_OUTPUT_MISMATCH",
+      "rule_id": "R-CONSIST-001",
+      "mutation_id": "CONSIST_001",
+      "step_id": "s002"
+    }
+  ],
+  "S18_CONSIST_001b": [
+    {
+      "error_type": "ANSWER_OUTPUT_MISMATCH",
+      "rule_id": "R-CONSIST-001",
+      "mutation_id": "CONSIST_001",
+      "step_id": "s002"
+    }
+  ],
+  "S18_CONSIST_001c": [
+    {
+      "error_type": "ANSWER_OUTPUT_MISMATCH",
+      "rule_id": "R-CONSIST-001",
+      "mutation_id": "CONSIST_001",
+      "step_id": "s002"
+    }
+  ],
+  "S19_CONSIST_004a": [
+    {
+      "error_type": "CROSS_STEP_CONTRADICTION",
+      "rule_id": "R-CONSIST-004",
+      "mutation_id": "CONSIST_004",
+      "step_id": "s001"
+    }
+  ],
+  "S19_CONSIST_004b": [
+    {
+      "error_type": "CROSS_STEP_CONTRADICTION",
+      "rule_id": "R-CONSIST-004",
+      "mutation_id": "CONSIST_004",
+      "step_id": "s001"
+    }
+  ],
+  "S19_CONSIST_004c": [
+    {
+      "error_type": "CROSS_STEP_CONTRADICTION",
+      "rule_id": "R-CONSIST-004",
+      "mutation_id": "CONSIST_004",
+      "step_id": "s001"
+    }
+  ],
+  "S20_CONSIST_005a": [
+    {
+      "error_type": "ANSWER_INCOMPLETE_FORMAT",
+      "rule_id": "R-CONSIST-005",
+      "mutation_id": "CONSIST_005",
+      "step_id": "s002"
+    }
+  ],
+  "S20_CONSIST_005b": [
+    {
+      "error_type": "ANSWER_INCOMPLETE_FORMAT",
+      "rule_id": "R-CONSIST-005",
+      "mutation_id": "CONSIST_005",
+      "step_id": "s002"
+    }
+  ],
+  "S20_CONSIST_005c": [
+    {
+      "error_type": "ANSWER_INCOMPLETE_FORMAT",
+      "rule_id": "R-CONSIST-005",
+      "mutation_id": "CONSIST_005",
+      "step_id": "s002"
+    }
+  ],
+  "S21_CONSIST_006a": [
+    {
+      "error_type": "ANSWER_GRANULARITY",
+      "rule_id": "R-CONSIST-006",
+      "mutation_id": "CONSIST_006",
+      "step_id": "s002"
+    }
+  ],
+  "S21_CONSIST_006b": [
+    {
+      "error_type": "ANSWER_GRANULARITY",
+      "rule_id": "R-CONSIST-006",
+      "mutation_id": "CONSIST_006",
+      "step_id": "s002"
+    }
+  ],
+  "S21_CONSIST_006c": [
+    {
+      "error_type": "ANSWER_GRANULARITY",
+      "rule_id": "R-CONSIST-006",
+      "mutation_id": "CONSIST_006",
+      "step_id": "s002"
+    }
+  ],
+  "S22_EXEC_001a": [
+    {
+      "error_type": "EXECUTION_FAILED",
+      "rule_id": "R-EXEC-001",
+      "mutation_id": "EXEC_001",
+      "step_id": "s001"
+    }
+  ],
+  "S22_EXEC_001b": [
+    {
+      "error_type": "EXECUTION_FAILED",
+      "rule_id": "R-EXEC-001",
+      "mutation_id": "EXEC_001",
+      "step_id": "s001"
+    }
+  ],
+  "S22_EXEC_001c": [
+    {
+      "error_type": "EXECUTION_FAILED",
+      "rule_id": "R-EXEC-001",
+      "mutation_id": "EXEC_001",
+      "step_id": "s001"
+    }
+  ],
+  "C01_clean": [],
+  "C02_clean": [],
+  "C03_clean": [],
+  "C04_clean": [],
+  "C05_clean": [],
+  "C06_clean": [],
+  "C07_clean": [],
+  "C08_clean": [],
+  "C09_clean": [],
+  "C10_clean": [],
+  "C11_clean": [],
+  "C12_clean": [],
+  "C13_clean": [],
+  "C14_clean": [],
+  "C15_clean": [],
+  "C16_clean": [],
+  "C17_clean": [],
+  "C18_clean": [],
+  "C19_clean": [],
+  "C20_clean": [],
+  "C21_clean": [],
+  "C22_clean": [],
+  "C23_clean": [],
+  "C24_clean": []
+}

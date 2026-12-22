@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S21_CONSIST_006c",
+  "findings": [
+    {
+      "finding_id": "S21_CONSIST_006c:R-CONSIST-006:s002:ANSWER_GRANULARITY:0",
+      "step_id": "s002",
+      "rule_id": "R-CONSIST-006",
+      "rule_version": "1.0",
+      "error_type": "ANSWER_GRANULARITY",
+      "category": "consistency",
+      "severity": "minor",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "format 要求四舍五入到 1 位小数，答案精度不符。",
+      "evidence": {
+        "line": 1,
+        "signal": "要求 1 位，答案给 2 位",
+        "snippet": "精度不符"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S12_AGG_006a",
+  "findings": [
+    {
+      "finding_id": "S12_AGG_006a:R-AGG-006:s001:AGG_WRONG_FUNCTION:0",
+      "step_id": "s001",
+      "rule_id": "R-AGG-006",
+      "rule_version": "1.0",
+      "error_type": "AGG_WRONG_FUNCTION",
+      "category": "aggregation",
+      "severity": "major",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "任务问平均，代码却用 sum()。",
+      "evidence": {
+        "line": 2,
+        "signal": "任务含 average/mean，代码用 sum 而非 mean",
+        "snippet": ".sum()"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 2,
+        "line_end": 2
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S11_AGG_004a",
+  "findings": [
+    {
+      "finding_id": "S11_AGG_004a:R-AGG-004:s001:AGG_NON_ADDITIVE_SUM:0",
+      "step_id": "s001",
+      "rule_id": "R-AGG-004",
+      "rule_version": "1.0",
+      "error_type": "AGG_NON_ADDITIVE_SUM",
+      "category": "aggregation",
+      "severity": "major",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "对不可加指标列 'conversion_rate'（semantic_type=rate）做 sum。",
+      "evidence": {
+        "line": 2,
+        "signal": "'conversion_rate' rate 参与 sum",
+        "snippet": "conversion_rate.sum()"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 2,
+        "line_end": 2
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

@@ -1,0 +1,996 @@
+{
+ "ir_version": "1.0",
+ "trajectory_id": "hv_FIELD_001",
+ "source": {
+  "format": "injected",
+  "adapter": "inject.build_trajectory",
+  "adapter_version": "0.2.0",
+  "raw_uri": null,
+  "sha256": null,
+  "captured_at": null
+ },
+ "task": {
+  "question": "What is the total revenue in the North region?",
+  "answer_type": "number",
+  "dataset_ids": [],
+  "constraints": []
+ },
+ "datasets": [
+  {
+   "dataset_id": "ds1",
+   "name": "sales.csv",
+   "uri": null,
+   "sha256": null,
+   "resolution": "explicit",
+   "schema": [
+    {
+     "name": "order_id",
+     "dtype": "int64",
+     "semantic_type": "identifier",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 800,
+     "unique_ratio": 1.0,
+     "examples": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "unit": null,
+     "numeric_parse_rate": null,
+     "date_parse_rate": null,
+     "distinct_values": null,
+     "values_complete": false,
+     "value_counts": null
+    },
+    {
+     "name": "customer_id",
+     "dtype": "int64",
+     "semantic_type": "identifier",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 120,
+     "unique_ratio": 0.15,
+     "examples": [
+      "111",
+      "110",
+      "84",
+      "97",
+      "89"
+     ],
+     "unit": null,
+     "numeric_parse_rate": null,
+     "date_parse_rate": null,
+     "distinct_values": null,
+     "values_complete": false,
+     "value_counts": null
+    },
+    {
+     "name": "region",
+     "dtype": "object",
+     "semantic_type": "category",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 4,
+     "unique_ratio": 0.005,
+     "examples": [
+      "West",
+      "West",
+      "North",
+      "South",
+      "North"
+     ],
+     "unit": null,
+     "numeric_parse_rate": 0.0,
+     "date_parse_rate": 0.0,
+     "distinct_values": [
+      "East",
+      "North",
+      "South",
+      "West"
+     ],
+     "values_complete": true,
+     "value_counts": [
+      [
+       "South",
+       266
+      ],
+      [
+       "East",
+       198
+      ],
+      [
+       "West",
+       197
+      ],
+      [
+       "North",
+       139
+      ]
+     ]
+    },
+    {
+     "name": "category",
+     "dtype": "object",
+     "semantic_type": "category",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 4,
+     "unique_ratio": 0.005,
+     "examples": [
+      "Food",
+      "Electronics",
+      "Clothing",
+      "Food",
+      "Books"
+     ],
+     "unit": null,
+     "numeric_parse_rate": 0.0,
+     "date_parse_rate": 0.0,
+     "distinct_values": [
+      "Books",
+      "Clothing",
+      "Electronics",
+      "Food"
+     ],
+     "values_complete": true,
+     "value_counts": [
+      [
+       "Electronics",
+       236
+      ],
+      [
+       "Clothing",
+       213
+      ],
+      [
+       "Food",
+       194
+      ],
+      [
+       "Books",
+       157
+      ]
+     ]
+    },
+    {
+     "name": "year",
+     "dtype": "int64",
+     "semantic_type": "measure",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 2,
+     "unique_ratio": 0.0025,
+     "examples": [
+      "2024",
+      "2025",
+      "2024",
+      "2025",
+      "2025"
+     ],
+     "unit": null,
+     "numeric_parse_rate": null,
+     "date_parse_rate": null,
+     "distinct_values": null,
+     "values_complete": false,
+     "value_counts": null
+    },
+    {
+     "name": "revenue",
+     "dtype": "float64",
+     "semantic_type": "measure",
+     "nullable": true,
+     "null_rate": 0.0213,
+     "unique_count": 779,
+     "unique_ratio": 0.9949,
+     "examples": [
+      "432.28",
+      "213.0",
+      "961.08",
+      "213.96",
+      "976.07"
+     ],
+     "unit": null,
+     "numeric_parse_rate": null,
+     "date_parse_rate": null,
+     "distinct_values": null,
+     "values_complete": false,
+     "value_counts": null
+    },
+    {
+     "name": "quantity",
+     "dtype": "object",
+     "semantic_type": "measure",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 753,
+     "unique_ratio": 0.9413,
+     "examples": [
+      "7,288",
+      "4,735",
+      "6,856",
+      "8,021",
+      "4,695"
+     ],
+     "unit": null,
+     "numeric_parse_rate": 1.0,
+     "date_parse_rate": 0.0512,
+     "distinct_values": null,
+     "values_complete": false,
+     "value_counts": [
+      [
+       "5,677",
+       3
+      ],
+      [
+       "8,749",
+       3
+      ],
+      [
+       "6,628",
+       3
+      ],
+      [
+       "5,989",
+       2
+      ],
+      [
+       "6,376",
+       2
+      ],
+      [
+       "7,443",
+       2
+      ],
+      [
+       "2,872",
+       2
+      ],
+      [
+       "2,921",
+       2
+      ],
+      [
+       "5,836",
+       2
+      ],
+      [
+       "5,899",
+       2
+      ],
+      [
+       "1,126",
+       2
+      ],
+      [
+       "7,832",
+       2
+      ],
+      [
+       "6,618",
+       2
+      ],
+      [
+       "2,126",
+       2
+      ],
+      [
+       "3,071",
+       2
+      ],
+      [
+       "7,192",
+       2
+      ],
+      [
+       "3,622",
+       2
+      ],
+      [
+       "2,883",
+       2
+      ],
+      [
+       "5,918",
+       2
+      ],
+      [
+       "5,316",
+       2
+      ],
+      [
+       "3,153",
+       2
+      ],
+      [
+       "6,340",
+       2
+      ],
+      [
+       "1,135",
+       2
+      ],
+      [
+       "3,249",
+       2
+      ],
+      [
+       "7,012",
+       2
+      ],
+      [
+       "8,104",
+       2
+      ],
+      [
+       "8,002",
+       2
+      ],
+      [
+       "2,867",
+       2
+      ],
+      [
+       "4,673",
+       2
+      ],
+      [
+       "5,293",
+       2
+      ],
+      [
+       "8,740",
+       2
+      ],
+      [
+       "4,965",
+       2
+      ],
+      [
+       "3,431",
+       2
+      ],
+      [
+       "5,408",
+       2
+      ],
+      [
+       "1,436",
+       2
+      ],
+      [
+       "2,612",
+       2
+      ],
+      [
+       "1,405",
+       2
+      ],
+      [
+       "6,711",
+       2
+      ],
+      [
+       "1,894",
+       2
+      ],
+      [
+       "1,953",
+       2
+      ],
+      [
+       "5,105",
+       2
+      ],
+      [
+       "7,948",
+       2
+      ],
+      [
+       "8,864",
+       2
+      ],
+      [
+       "5,670",
+       2
+      ],
+      [
+       "8,211",
+       1
+      ],
+      [
+       "1,980",
+       1
+      ],
+      [
+       "6,321",
+       1
+      ],
+      [
+       "3,329",
+       1
+      ],
+      [
+       "1,157",
+       1
+      ],
+      [
+       "3,666",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "status",
+     "dtype": "object",
+     "semantic_type": "category",
+     "nullable": true,
+     "null_rate": 0.03,
+     "unique_count": 2,
+     "unique_ratio": 0.0026,
+     "examples": [
+      "Completed",
+      "Completed",
+      "Completed",
+      "Completed",
+      "Completed"
+     ],
+     "unit": null,
+     "numeric_parse_rate": 0.0,
+     "date_parse_rate": 0.0,
+     "distinct_values": [
+      "Cancelled",
+      "Completed"
+     ],
+     "values_complete": true,
+     "value_counts": [
+      [
+       "Completed",
+       748
+      ],
+      [
+       "Cancelled",
+       28
+      ]
+     ]
+    },
+    {
+     "name": "conversion_rate",
+     "dtype": "float64",
+     "semantic_type": "rate",
+     "nullable": true,
+     "null_rate": 0.1163,
+     "unique_count": 492,
+     "unique_ratio": 0.6959,
+     "examples": [
+      "0.496",
+      "0.819",
+      "0.544",
+      "0.281",
+      "0.6"
+     ],
+     "unit": null,
+     "numeric_parse_rate": null,
+     "date_parse_rate": null,
+     "distinct_values": null,
+     "values_complete": false,
+     "value_counts": null
+    },
+    {
+     "name": "segment",
+     "dtype": "object",
+     "semantic_type": "category",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 2,
+     "unique_ratio": 0.0025,
+     "examples": [
+      "Standard",
+      "Standard",
+      "Premium",
+      "Premium",
+      "Standard"
+     ],
+     "unit": null,
+     "numeric_parse_rate": 0.0,
+     "date_parse_rate": 0.0,
+     "distinct_values": [
+      "Premium",
+      "Standard"
+     ],
+     "values_complete": true,
+     "value_counts": [
+      [
+       "Standard",
+       577
+      ],
+      [
+       "Premium",
+       223
+      ]
+     ]
+    },
+    {
+     "name": "city",
+     "dtype": "object",
+     "semantic_type": "category",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 20,
+     "unique_ratio": 0.025,
+     "examples": [
+      "City13",
+      "City01",
+      "City18",
+      "City07",
+      "City14"
+     ],
+     "unit": null,
+     "numeric_parse_rate": 0.0,
+     "date_parse_rate": 0.0,
+     "distinct_values": [
+      "City00",
+      "City01",
+      "City02",
+      "City03",
+      "City04",
+      "City05",
+      "City06",
+      "City07",
+      "City08",
+      "City09",
+      "City10",
+      "City11",
+      "City12",
+      "City13",
+      "City14",
+      "City15",
+      "City16",
+      "City17",
+      "City18",
+      "City19"
+     ],
+     "values_complete": true,
+     "value_counts": [
+      [
+       "City19",
+       67
+      ],
+      [
+       "City04",
+       59
+      ],
+      [
+       "City01",
+       57
+      ],
+      [
+       "City03",
+       55
+      ],
+      [
+       "City14",
+       49
+      ],
+      [
+       "City18",
+       43
+      ],
+      [
+       "City08",
+       42
+      ],
+      [
+       "City02",
+       42
+      ],
+      [
+       "City06",
+       41
+      ],
+      [
+       "City17",
+       41
+      ],
+      [
+       "City09",
+       40
+      ],
+      [
+       "City07",
+       39
+      ],
+      [
+       "City12",
+       36
+      ],
+      [
+       "City13",
+       34
+      ],
+      [
+       "City16",
+       34
+      ],
+      [
+       "City10",
+       33
+      ],
+      [
+       "City15",
+       32
+      ],
+      [
+       "City11",
+       25
+      ],
+      [
+       "City05",
+       20
+      ],
+      [
+       "City00",
+       11
+      ]
+     ]
+    },
+    {
+     "name": "order_date",
+     "dtype": "object",
+     "semantic_type": "datetime",
+     "nullable": false,
+     "null_rate": 0.0,
+     "unique_count": 477,
+     "unique_ratio": 0.5962,
+     "examples": [
+      "22/01/2024",
+      "03/01/2025",
+      "23/03/2024",
+      "03/01/2025",
+      "17/01/2025"
+     ],
+     "unit": null,
+     "numeric_parse_rate": 0.0,
+     "date_parse_rate": 1.0,
+     "distinct_values": null,
+     "values_complete": false,
+     "value_counts": [
+      [
+       "16/03/2025",
+       6
+      ],
+      [
+       "09/07/2025",
+       5
+      ],
+      [
+       "03/01/2025",
+       5
+      ],
+      [
+       "22/12/2025",
+       5
+      ],
+      [
+       "04/02/2025",
+       4
+      ],
+      [
+       "06/03/2024",
+       4
+      ],
+      [
+       "08/03/2025",
+       4
+      ],
+      [
+       "27/08/2025",
+       4
+      ],
+      [
+       "04/07/2025",
+       4
+      ],
+      [
+       "18/01/2024",
+       4
+      ],
+      [
+       "21/01/2024",
+       4
+      ],
+      [
+       "21/08/2025",
+       4
+      ],
+      [
+       "20/03/2024",
+       4
+      ],
+      [
+       "06/08/2025",
+       4
+      ],
+      [
+       "19/07/2025",
+       4
+      ],
+      [
+       "17/01/2025",
+       4
+      ],
+      [
+       "06/07/2025",
+       4
+      ],
+      [
+       "16/09/2025",
+       4
+      ],
+      [
+       "14/07/2025",
+       3
+      ],
+      [
+       "03/12/2025",
+       3
+      ],
+      [
+       "20/11/2025",
+       3
+      ],
+      [
+       "17/06/2024",
+       3
+      ],
+      [
+       "21/09/2025",
+       3
+      ],
+      [
+       "22/02/2025",
+       3
+      ],
+      [
+       "19/10/2024",
+       3
+      ],
+      [
+       "16/07/2024",
+       3
+      ],
+      [
+       "14/01/2025",
+       3
+      ],
+      [
+       "18/08/2025",
+       3
+      ],
+      [
+       "10/04/2025",
+       3
+      ],
+      [
+       "23/05/2025",
+       3
+      ],
+      [
+       "05/06/2025",
+       3
+      ],
+      [
+       "25/01/2024",
+       3
+      ],
+      [
+       "19/12/2025",
+       3
+      ],
+      [
+       "22/11/2024",
+       3
+      ],
+      [
+       "14/10/2024",
+       3
+      ],
+      [
+       "19/03/2025",
+       3
+      ],
+      [
+       "20/11/2024",
+       3
+      ],
+      [
+       "19/08/2024",
+       3
+      ],
+      [
+       "05/02/2025",
+       3
+      ],
+      [
+       "14/01/2024",
+       3
+      ],
+      [
+       "27/08/2024",
+       3
+      ],
+      [
+       "12/01/2025",
+       3
+      ],
+      [
+       "01/11/2025",
+       3
+      ],
+      [
+       "15/03/2025",
+       3
+      ],
+      [
+       "01/12/2024",
+       3
+      ],
+      [
+       "27/03/2025",
+       3
+      ],
+      [
+       "12/07/2024",
+       3
+      ],
+      [
+       "24/04/2025",
+       3
+      ],
+      [
+       "26/04/2025",
+       3
+      ],
+      [
+       "07/09/2024",
+       3
+      ]
+     ]
+    }
+   ],
+   "profile": {
+    "rows": 800,
+    "columns": 12
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "s001",
+   "index": 1,
+   "type": "code",
+   "role": "assistant",
+   "content": "Analyze sales.csv",
+   "code": {
+    "language": "python",
+    "source": "df = pd.read_csv('sales.csv')\nnorth = df[df.region == 'North']\nans = north.profit.sum()\nprint(ans)",
+    "statement_spans": [
+     {
+      "stmt_index": 0,
+      "start_line": 1,
+      "end_line": 1
+     },
+     {
+      "stmt_index": 1,
+      "start_line": 2,
+      "end_line": 2
+     },
+     {
+      "stmt_index": 2,
+      "start_line": 3,
+      "end_line": 3
+     },
+     {
+      "stmt_index": 3,
+      "start_line": 4,
+      "end_line": 4
+     }
+    ]
+   },
+   "tool": null,
+   "observation": {
+    "stdout": "",
+    "stderr": "",
+    "result": null,
+    "exit_code": 1,
+    "output_paired": true
+   },
+   "linked_dataset_ids": [
+    "ds1"
+   ],
+   "parent_step_id": null,
+   "source_span": null,
+   "raw": {},
+   "snapshots": [
+    {
+     "stmt_idx": 0,
+     "vars": {
+      "df": {
+       "kind": "dataframe",
+       "rows": 800,
+       "columns": [
+        "order_id",
+        "customer_id",
+        "region",
+        "category",
+        "year",
+        "revenue",
+        "quantity",
+        "status",
+        "conversion_rate",
+        "segment",
+        "city",
+        "order_date"
+       ],
+       "dtypes": {
+        "order_id": "int64",
+        "customer_id": "int64",
+        "region": "object",
+        "category": "object",
+        "year": "int64",
+        "revenue": "float64",
+        "quantity": "object",
+        "status": "object",
+        "conversion_rate": "float64",
+        "segment": "object",
+        "city": "object",
+        "order_date": "object"
+       },
+       "head": []
+      }
+     }
+    },
+    {
+     "stmt_idx": 3,
+     "vars": {
+      "ans": {
+       "kind": "scalar",
+       "type": "number",
+       "value": null
+      }
+     }
+    }
+   ],
+   "runtime_error": {
+    "type": "AttributeError",
+    "message": "'DataFrame' object has no attribute 'profit'"
+   }
+  }
+ ],
+ "answer": {
+  "text": "",
+  "value": null,
+  "unit": null,
+  "source_step_id": "s001"
+ },
+ "execution": {
+  "mode": "full",
+  "environment": {
+   "python": "3.12"
+  },
+  "seeds": {
+   "demo": 0
+  },
+  "duration_ms": null
+ },
+ "metadata": {
+  "tags": [
+   "hard_variant",
+   "injected"
+  ],
+  "task_id": "hv_FIELD_001",
+  "mutation": "FIELD_001"
+ }
+}

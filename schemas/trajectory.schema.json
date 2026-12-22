@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aed.local/schemas/trajectory.schema.json",
+  "title": "AED Trajectory IR",
+  "description": "规则驱动的 Agent 数据分析错误检测器的统一轨迹表示。",
+  "type": "object",
+  "required": ["ir_version", "trajectory_id", "task", "datasets", "steps", "answer"],
+  "properties": {
+    "ir_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "trajectory_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "task": {
+      "$ref": "#/$defs/task"
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dataset"
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/step"
+      }
+    },
+    "answer": {
+      "$ref": "#/$defs/answer"
+    },
+    "execution": {
+      "$ref": "#/$defs/execution"
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "span": {
+      "type": "object",
+      "required": ["line_start", "line_end"],
+      "properties": {
+        "line_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "line_end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "col_start": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "col_end": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "type": "string",
+          "description": "原始格式，如 openai_tool_calls、langchain、notebook、react_text、custom_jsonl。"
+        },
+        "adapter": {
+          "type": "string"
+        },
+        "adapter_version": {
+          "type": "string"
+        },
+        "raw_uri": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "captured_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": true
+    },
+    "task": {
+      "type": "object",
+      "required": ["question", "answer_type"],
+      "properties": {
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "answer_type": {
+          "type": "string",
+          "enum": ["number", "string", "boolean", "table", "list", "unknown"]
+        },
+        "dataset_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["kind", "text"],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["filter", "aggregation", "time_range", "entity", "denominator", "other"]
+              },
+              "text": {
+                "type": "string"
+              },
+              "span": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "value": {}
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "column": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dtype": {
+          "type": "string"
+        },
+        "semantic_type": {
+          "type": "string",
+          "enum": [
+            "identifier",
+            "category",
+            "datetime",
+            "measure",
+            "rate",
+            "ratio",
+            "percentage",
+            "text",
+            "boolean",
+            "unknown"
+          ]
+        },
+        "nullable": {
+          "type": "boolean"
+        },
+        "null_rate": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "unique_count": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "unique_ratio": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "examples": {
+          "type": "array",
+          "items": {}
+        },
+        "unit": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": true
+    },
+    "dataset": {
+      "type": "object",
+      "required": ["dataset_id", "name"],
+      "properties": {
+        "dataset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uri": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "resolution": {
+          "type": "string",
+          "enum": ["explicit", "inferred", "ambiguous", "missing"]
+        },
+        "schema": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/column"
+          }
+        },
+        "profile": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "statement_span": {
+      "type": "object",
+      "required": ["stmt_index", "start_line", "end_line"],
+      "properties": {
+        "stmt_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "start_line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_line": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "code": {
+      "type": "object",
+      "required": ["language", "source"],
+      "properties": {
+        "language": {
+          "type": "string",
+          "enum": ["python", "sql", "shell", "other"]
+        },
+        "source": {
+          "type": "string"
+        },
+        "statement_spans": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/statement_span"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "tool": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "arguments": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "call_id": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": true
+    },
+    "observation": {
+      "type": "object",
+      "properties": {
+        "stdout": {
+          "type": "string"
+        },
+        "stderr": {
+          "type": "string"
+        },
+        "result": {
+          "type": ["object", "array", "string", "number", "boolean", "null"]
+        },
+        "exit_code": {
+          "type": ["integer", "null"]
+        },
+        "output_paired": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "step": {
+      "type": "object",
+      "required": ["step_id", "index", "type"],
+      "properties": {
+        "step_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "type": {
+          "type": "string",
+          "enum": ["plan", "tool_call", "code", "observation", "answer"]
+        },
+        "role": {
+          "type": "string",
+          "enum": ["system", "user", "assistant", "tool", "unknown"]
+        },
+        "content": {
+          "type": "string"
+        },
+        "code": {
+          "$ref": "#/$defs/code"
+        },
+        "tool": {
+          "$ref": "#/$defs/tool"
+        },
+        "observation": {
+          "$ref": "#/$defs/observation"
+        },
+        "linked_dataset_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "parent_step_id": {
+          "type": ["string", "null"]
+        },
+        "source_span": {
+          "$ref": "#/$defs/span"
+        },
+        "raw": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "answer": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "value": {
+          "type": ["object", "array", "string", "number", "boolean", "null"]
+        },
+        "unit": {
+          "type": ["string", "null"]
+        },
+        "source_step_id": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": true
+    },
+    "execution": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["none", "snapshot_only", "full"]
+        },
+        "environment": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "seeds": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "duration_ms": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

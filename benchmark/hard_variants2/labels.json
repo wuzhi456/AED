@@ -1,0 +1,218 @@
+{
+  "w2_FILTER_003": [
+    {
+      "error_type": "FILTER_CASE_SPACE_MISMATCH",
+      "rule_id": "R-FILTER-003",
+      "mutation_id": "FILTER_003",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_004": [
+    {
+      "error_type": "AGG_NON_ADDITIVE_SUM",
+      "rule_id": "R-AGG-004",
+      "mutation_id": "AGG_004",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_006": [
+    {
+      "error_type": "AGG_WRONG_FUNCTION",
+      "rule_id": "R-AGG-006",
+      "mutation_id": "AGG_006",
+      "step_id": "s001"
+    }
+  ],
+  "w2_FIELD_004": [
+    {
+      "error_type": "FIELD_ID_AS_MEASURE",
+      "rule_id": "R-FIELD-004",
+      "mutation_id": "FIELD_004",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_001": [
+    {
+      "error_type": "AGG_COUNT_NOT_DISTINCT",
+      "rule_id": "R-AGG-001",
+      "mutation_id": "AGG_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_METRIC_003": [
+    {
+      "error_type": "METRIC_GROWTH_DENOMINATOR",
+      "rule_id": "R-METRIC-003",
+      "mutation_id": "METRIC_003",
+      "step_id": "s001"
+    }
+  ],
+  "w2_METRIC_001": [
+    {
+      "error_type": "METRIC_DENOMINATOR",
+      "rule_id": "R-METRIC-001",
+      "mutation_id": "METRIC_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_TYPE_001": [
+    {
+      "error_type": "TYPE_NUMERIC_AS_STRING",
+      "rule_id": "R-TYPE-001",
+      "mutation_id": "TYPE_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_FILTER_003b": [
+    {
+      "error_type": "FILTER_CASE_SPACE_MISMATCH",
+      "rule_id": "R-FILTER-003",
+      "mutation_id": "FILTER_003",
+      "step_id": "s001"
+    }
+  ],
+  "w2_FILTER_003c": [
+    {
+      "error_type": "FILTER_CASE_SPACE_MISMATCH",
+      "rule_id": "R-FILTER-003",
+      "mutation_id": "FILTER_003",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_004b": [
+    {
+      "error_type": "AGG_NON_ADDITIVE_SUM",
+      "rule_id": "R-AGG-004",
+      "mutation_id": "AGG_004",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_004c": [
+    {
+      "error_type": "AGG_NON_ADDITIVE_SUM",
+      "rule_id": "R-AGG-004",
+      "mutation_id": "AGG_004",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_006b": [
+    {
+      "error_type": "AGG_WRONG_FUNCTION",
+      "rule_id": "R-AGG-006",
+      "mutation_id": "AGG_006",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_006c": [
+    {
+      "error_type": "AGG_WRONG_FUNCTION",
+      "rule_id": "R-AGG-006",
+      "mutation_id": "AGG_006",
+      "step_id": "s001"
+    }
+  ],
+  "w2_FIELD_004b": [
+    {
+      "error_type": "FIELD_ID_AS_MEASURE",
+      "rule_id": "R-FIELD-004",
+      "mutation_id": "FIELD_004",
+      "step_id": "s001"
+    }
+  ],
+  "w2_FIELD_004c": [
+    {
+      "error_type": "FIELD_ID_AS_MEASURE",
+      "rule_id": "R-FIELD-004",
+      "mutation_id": "FIELD_004",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_001b": [
+    {
+      "error_type": "AGG_COUNT_NOT_DISTINCT",
+      "rule_id": "R-AGG-001",
+      "mutation_id": "AGG_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_001c": [
+    {
+      "error_type": "AGG_COUNT_NOT_DISTINCT",
+      "rule_id": "R-AGG-001",
+      "mutation_id": "AGG_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_METRIC_003b": [
+    {
+      "error_type": "METRIC_GROWTH_DENOMINATOR",
+      "rule_id": "R-METRIC-003",
+      "mutation_id": "METRIC_003",
+      "step_id": "s001"
+    }
+  ],
+  "w2_METRIC_003c": [
+    {
+      "error_type": "METRIC_GROWTH_DENOMINATOR",
+      "rule_id": "R-METRIC-003",
+      "mutation_id": "METRIC_003",
+      "step_id": "s001"
+    }
+  ],
+  "w2_METRIC_001b": [
+    {
+      "error_type": "METRIC_DENOMINATOR",
+      "rule_id": "R-METRIC-001",
+      "mutation_id": "METRIC_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_METRIC_001c": [
+    {
+      "error_type": "METRIC_DENOMINATOR",
+      "rule_id": "R-METRIC-001",
+      "mutation_id": "METRIC_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_TYPE_001b": [
+    {
+      "error_type": "TYPE_NUMERIC_AS_STRING",
+      "rule_id": "R-TYPE-001",
+      "mutation_id": "TYPE_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_TYPE_001c": [
+    {
+      "error_type": "TYPE_NUMERIC_AS_STRING",
+      "rule_id": "R-TYPE-001",
+      "mutation_id": "TYPE_001",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_003a": [
+    {
+      "error_type": "AGG_MEAN_OF_MEANS",
+      "rule_id": "R-AGG-003",
+      "mutation_id": "AGG_003",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_003b": [
+    {
+      "error_type": "AGG_MEAN_OF_MEANS",
+      "rule_id": "R-AGG-003",
+      "mutation_id": "AGG_003",
+      "step_id": "s001"
+    }
+  ],
+  "w2_AGG_003c": [
+    {
+      "error_type": "AGG_MEAN_OF_MEANS",
+      "rule_id": "R-AGG-003",
+      "mutation_id": "AGG_003",
+      "step_id": "s001"
+    }
+  ]
+}

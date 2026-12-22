@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S10_AGG_003a",
+  "findings": [
+    {
+      "finding_id": "S10_AGG_003a:R-AGG-003:s001:AGG_MEAN_OF_MEANS:0",
+      "step_id": "s001",
+      "rule_id": "R-AGG-003",
+      "rule_version": "1.0",
+      "error_type": "AGG_MEAN_OF_MEANS",
+      "category": "aggregation",
+      "severity": "major",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "对分组均值再次求均值，未按组大小加权。",
+      "evidence": {
+        "line": 2,
+        "signal": "groupby(...).mean() 后再 .mean()",
+        "snippet": ".mean().mean() / .agg('mean').mean()"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 2,
+        "line_end": 2
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

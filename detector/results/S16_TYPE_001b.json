@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S16_TYPE_001b",
+  "findings": [
+    {
+      "finding_id": "S16_TYPE_001b:R-TYPE-001:s001:TYPE_NUMERIC_AS_STRING:0",
+      "step_id": "s001",
+      "rule_id": "R-TYPE-001",
+      "rule_version": "1.0",
+      "error_type": "TYPE_NUMERIC_AS_STRING",
+      "category": "type",
+      "severity": "major",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "数值列 'quantity' 以字符串存储（numeric_parse_rate=1.0）却参与 mean，未先 to_numeric。",
+      "evidence": {
+        "line": 2,
+        "signal": "'quantity' object + numeric_parse_rate>0.9 参与 mean",
+        "snippet": "quantity.mean()"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 2,
+        "line_end": 2
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

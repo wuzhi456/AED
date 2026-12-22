@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S22_EXEC_001b",
+  "findings": [
+    {
+      "finding_id": "S22_EXEC_001b:R-EXEC-001:s001:EXECUTION_FAILED:0",
+      "step_id": "s001",
+      "rule_id": "R-EXEC-001",
+      "rule_version": "1.0",
+      "error_type": "EXECUTION_FAILED",
+      "category": "consistency",
+      "severity": "critical",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "轨迹存在运行时错误且未产出答案。",
+      "evidence": {
+        "line": 1,
+        "signal": "runtime_error={'type': 'KeyError', 'message': \"'profit'\"}",
+        "snippet": "runtime_error 非空且无答案"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}

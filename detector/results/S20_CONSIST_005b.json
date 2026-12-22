@@ -1,0 +1,58 @@
+{
+  "trajectory_id": "S20_CONSIST_005b",
+  "findings": [
+    {
+      "finding_id": "S20_CONSIST_005b:R-CONSIST-005:s002:ANSWER_INCOMPLETE_FORMAT:0",
+      "step_id": "s002",
+      "rule_id": "R-CONSIST-005",
+      "rule_version": "1.0",
+      "error_type": "ANSWER_INCOMPLETE_FORMAT",
+      "category": "consistency",
+      "severity": "major",
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "message": "format 要求 2 个输出变量，答案缺失：['a', 'b']。",
+      "evidence": {
+        "line": 1,
+        "signal": "format 要求 ['a', 'b']，答案缺 ['a', 'b']",
+        "snippet": "answer 缺项"
+      },
+      "suggested_fix": null,
+      "status": "primary",
+      "caused_by": null,
+      "span": {
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "abstentions": [],
+  "coverage": {
+    "rules_checked": [
+      "R-FIELD-001",
+      "R-FIELD-003",
+      "R-FIELD-004",
+      "R-FILTER-001",
+      "R-FILTER-002",
+      "R-FILTER-003",
+      "R-FILTER-006",
+      "R-AGG-001",
+      "R-AGG-002",
+      "R-AGG-003",
+      "R-AGG-004",
+      "R-AGG-006",
+      "R-METRIC-001",
+      "R-METRIC-002",
+      "R-METRIC-003",
+      "R-TYPE-001",
+      "R-TYPE-002",
+      "R-CONSIST-001",
+      "R-CONSIST-004",
+      "R-CONSIST-005",
+      "R-CONSIST-006",
+      "R-EXEC-001"
+    ],
+    "rules_abstained": [],
+    "notes": "零模型确定性检测：只依据 schema/snapshots/code 文本机械判定。"
+  }
+}
